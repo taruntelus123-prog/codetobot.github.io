@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>[Your Name] — Tech Workshops & Student Projects</title>
+  <meta name="description" content="Workshops, projects, student reviews and certificates — Portfolio of [Your Name], tech educator." />
+  <style>
+    :root{--accent:#0b76ef;--bg:#ffffff;--text:#0b1220;--muted:#556;--card:#f8f9fb}
+    *{box-sizing:border-box}body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.5}
+    .container{max-width:980px;margin:32px auto;padding:0 20px}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+    .brand{display:flex;gap:14px;align-items:center}
+    .avatar{width:72px;height:72px;border-radius:12px;object-fit:cover;box-shadow:0 6px 20px rgba(11,118,239,0.12)}
+    h1{font-size:1.6rem;margin:0}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    nav{display:flex;gap:12px}
+    nav a{padding:10px 12px;border-radius:8px;text-decoration:none;color:var(--text);font-weight:600}
+    .btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none;display:inline-block}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:28px;align-items:center;margin-bottom:28px}
+    .hero .card{background:var(--card);padding:18px;border-radius:14px}
+    .stats{display:flex;gap:12px;margin-top:12px}
+    .stat{background:#fff;padding:10px;border-radius:10px;min-width:94px;text-align:center;box-shadow:0 6px 18px rgba(12,18,26,0.04)}
+
+    section{margin:22px 0}
+    h2{font-size:1.15rem;margin-bottom:10px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+
+    .card{background:#fff;padding:14px;border-radius:12px;box-shadow:0 8px 30px rgba(13,18,30,0.04)}
+    .card h3{margin:0 0 8px;font-size:1rem}
+    .muted{color:var(--muted);font-size:0.95rem}
+
+    .workshop .meta{font-size:0.9rem;color:var(--muted);margin-bottom:8px}
+    .project img{width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:8px}
+
+    .reviews .review{padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfdff);border:1px solid #f0f6ff}
+
+    form .row{display:flex;gap:8px}
+    input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef9}
+    footer{padding:18px 0;color:var(--muted);font-size:0.9rem;text-align:center}
+
+    /* mobile */
+    @media(max-width:780px){.hero{grid-template-columns:1fr}.avatar{width:64px;height:64px}}
+
+    /* small helpers */
+    .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+    .tag{background:#eef6ff;padding:6px 8px;border-radius:8px;font-weight:600;font-size:0.85rem;color:var(--accent)}
+
+    /* smooth-scroll target offset */
+    :target{scroll-margin-top:24px}
+
+    /* dark mode simple */
+    .dark{--bg:#09101a;--text:#e6eef8;--muted:#9fb0c8;--card:#07121a}
+    .topbar{display:flex;gap:8px}
+  </style>
+</head>
+<body>
+  <div class="container" id="top">
+    <header>
+      <div class="brand">
+        <img src="avatar.jpg" alt="Your photo" class="avatar" id="avatarImg" />
+        <div>
+          <h1 id="authorName">[Your Name]</h1>
+          <p class="lead">Tech educator — Workshops in coding, robotics & AI • Hands-on, project-led learning</p>
+        </div>
+      </div>
+      <div class="topbar">
+        <nav>
+          <a href="#workshops">Workshops</a>
+          <a href="#projects">Projects</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div style="display:flex;align-items:center;gap:8px;margin-left:12px">
+          <a class="btn" href="#contact">Book Workshop</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="card">
+          <h2>Make learning fun — Workshops that build skills</h2>
+          <p class="muted">I run short, practical workshops for students (ages 10–18). Each workshop includes hands-on projects, a certificate, and a final demo day.</p>
+          <div class="stats">
+            <div class="stat"><div style="font-weight:700">120+</div><div class="muted">Students taught</div></div>
+            <div class="stat"><div style="font-weight:700">24</div><div class="muted">Workshops run</div></div>
+            <div class="stat"><div style="font-weight:700">95%</div><div class="muted">Positive reviews</div></div>
+          </div>
+          <div style="margin-top:12px">
+            <a class="btn" href="#workshops">See Workshops</a>
+            <a style="margin-left:10px;text-decoration:none;padding:10px 12px;border-radius:8px;border:1px solid rgba(11,118,239,0.12);font-weight:600" href="#projects">See Projects</a>
+          </div>
+        </div>
+
+        <section id="workshops" class="workshop" style="margin-top:16px">
+          <h2>Workshops — What I teach</h2>
+          <div class="grid">
+            <div class="card">
+              <h3>Simple Buzzer Alarm (Grade 5)</h3>
+              <div class="meta">Duration: 2 hours • Tools: Breadboard, buzzer, battery, wires</div>
+              <p class="muted">Learn circuits, components, and safe soldering basics. Students build a buzzer alarm to take home.</p>
+              <div class="tags"><span class="tag">Hands-on</span><span class="tag">Beginner</span></div>
+            </div>
+
+            <div class="card">
+              <h3>Blinking LED with 555 Timer (Grade 7)</h3>
+              <div class="meta">Duration: 2.5 hours • Tools: 555 IC, LEDs, resistors, breadboard</div>
+              <p class="muted">Understand timing circuits and electronics fundamentals through a fun blinking LED project.</p>
+            </div>
+
+            <div class="card">
+              <h3>Arduino: Digital Dice (Grade 9)</h3>
+              <div class="meta">Duration: 4 hours • Tools: Arduino UNO, breadboard, LEDs</div>
+              <p class="muted">Intro to microcontrollers. Students program a dice-rolling LED sequence and learn basic code structure.</p>
+            </div>
+
+            <div class="card">
+              <h3>Obstacle Avoidance Robot (Grade 10)</h3>
+              <div class="meta">Duration: 6 hours • Tools: Arduino, ultrasonic sensor, DC motors</div>
+              <p class="muted">Build and test a small robot that senses obstacles and navigates around them.</p>
+            </div>
+
+          </div>
+        </section>
+
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3>Quick contact</h3>
+          <p class="muted">Phone: <strong>[your-phone]</strong><br>Email: <strong>[your-email]</strong></p>
+          <p style="margin-top:8px"><a class="btn" href="#contact">Book a seat</a></p>
+          <hr style="margin:12px 0;border:none;border-top:1px solid #eef4ff">
+          <h3>Certificates</h3>
+          <p class="muted">Each student receives a completion certificate and a GitHub repo (for programming courses).</p>
+        </div>
+
+        <div style="height:12px"></div>
+        <div class="card">
+          <h3>Popular project</h3>
+          <img src="project-sample.jpg" alt="sample project" style="width:100%;height:160px;object-fit:cover;border-radius:8px;margin-top:8px"/>
+          <p class="muted" style="margin-top:8px">Obstacle Avoidance Robot — students build, code, and test.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section id="projects">
+      <h2>Projects — Student & Personal</h2>
+      <div class="grid">
+        <div class="card project">
+          <img src="proj-buzzer.jpg" alt="buzzer"/>
+          <h3>Simple Buzzer Alarm</h3>
+          <p class="muted">Students learn about circuits, switches, and power. Great first project for confidence.</p>
+        </div>
+
+        <div class="card project">
+          <img src="proj-robot.jpg" alt="robot"/>
+          <h3>Obstacle Avoidance Robot</h3>
+          <p class="muted">Ultrasonic sensor + Arduino — students write code for decision-making.</p>
+        </div>
+
+        <div class="card project">
+          <img src="proj-dice.jpg" alt="digital-dice"/>
+          <h3>Digital Dice (Arduino)</h3>
+          <p class="muted">Intro to digital outputs, loops, and simple randomness in microcontrollers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="reviews">
+      <h2>Student reviews</h2>
+      <div class="grid">
+        <div class="card review">
+          <strong>Riya (Parent)</strong>
+          <p class="muted" style="margin-top:6px">"My son became confident with circuits after just three classes — clear teaching and lots of practice."</p>
+        </div>
+        <div class="card review">
+          <strong>Arjun (Student)</strong>
+          <p class="muted" style="margin-top:6px">"Loved building the robot. We coded and tested — teacher helped everyone step-by-step."</p>
+        </div>
+        <div class="card review">
+          <strong>Priya (Parent)</strong>
+          <p class="muted" style="margin-top:6px">"Professional and patient. Great for beginners and curious kids."</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact & Booking</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Book a workshop</h3>
+          <p class="muted">Fill this form or message me on WhatsApp.</p>
+          <form action="" onsubmit="event.preventDefault();alert('Replace this with a Google Form or email action URL.')">
+            <div class="row"><input placeholder="Full name" required></div>
+            <div class="row" style="margin-top:8px"><input placeholder="Phone / WhatsApp" required></div>
+            <div style="margin-top:8px"><textarea placeholder="Which workshop are you interested in?" rows="3" required></textarea></div>
+            <div style="margin-top:10px"><button class="btn" type="submit">Send booking</button></div>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3>Contact info</h3>
+          <p class="muted">Phone: <strong>[your-phone]</strong><br>Email: <strong>[your-email]</strong><br>Location: <strong>[City, State]</strong></p>
+
+          <h3 style="margin-top:12px">Social</h3>
+          <p class="muted">Add links to LinkedIn, Instagram, and GitHub.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> [Your Name] — Tech workshops • Built for GitHub Pages
+    </footer>
+  </div>
+
+  <script>
+    // small interactivity: replace placeholders and enable dark mode toggle via dblclick on avatar
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Replace these with your info (quickly editable)
+    const config = {
+      name: '[Your Name]',
+      phone: '[your-phone]',
+      email: '[your-email]'
+    };
+    document.getElementById('authorName').textContent = config.name;
+    // Avatar -- if avatar.jpg not present, show a simple SVG fallback
+    const avatar = document.getElementById('avatarImg');
+    avatar.onerror = function(){ avatar.src = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160"><rect width="100%" height="100%" fill="%230b76ef" rx="20"/><text x="50%" y="55%" font-size="48" fill="white" text-anchor="middle" font-family="Arial">A</text></svg>' }
+
+    // simple dark mode toggle: double-click avatar
+    let dark=false;avatar.addEventListener('dblclick',()=>{dark=!dark;document.documentElement.classList.toggle('dark',dark)})
+
+    // smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id.length>1){e.preventDefault();document.querySelector(id).scrollIntoView({behavior:'smooth'})}})})
+
+  </script>
+</body>
+</html>
