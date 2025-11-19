@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>[Your Name] — Tech Workshops & Student Projects</title>
-  <meta name="description" content="Workshops, projects, student reviews and certificates — Portfolio of [Your Name], tech educator." />
+  <title>Tarun Y L — Tech Workshops & Student Projects</title>
+  <meta name="description" content="Workshops, projects, student reviews and certificates — Portfolio of Tarun Y L, tech educator." />
   <style>
     :root{--accent:#0b76ef;--bg:#ffffff;--text:#0b1220;--muted:#556;--card:#f8f9fb}
     *{box-sizing:border-box}body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.5}
-    .container{max-width:980px;margin:32px auto;padding:0 20px}
-    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+    .container{max-inline-size:980px;margin-block:32px;margin-inline:auto;padding-block:0;padding-inline:20px}
+    header{display:flex;align-items:center;justify-content:space-between;margin-block-end:22px}
     .brand{display:flex;gap:14px;align-items:center}
-    .avatar{width:72px;height:72px;border-radius:12px;object-fit:cover;box-shadow:0 6px 20px rgba(11,118,239,0.12)}
+    .avatar{inline-size:72px;block-size:72px;border-radius:12px;object-fit:cover;box-shadow:0 6px 20px rgba(11,118,239,0.12)}
     h1{font-size:1.6rem;margin:0}
     p.lead{margin:6px 0 0;color:var(--muted)}
     nav{display:flex;gap:12px}
@@ -19,33 +19,33 @@
     .btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none;display:inline-block}
 
     /* Hero */
-    .hero{display:grid;grid-template-columns:1fr 320px;gap:28px;align-items:center;margin-bottom:28px}
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:28px;align-items:center;margin-block-end:28px}
     .hero .card{background:var(--card);padding:18px;border-radius:14px}
-    .stats{display:flex;gap:12px;margin-top:12px}
-    .stat{background:#fff;padding:10px;border-radius:10px;min-width:94px;text-align:center;box-shadow:0 6px 18px rgba(12,18,26,0.04)}
+    .stats{display:flex;gap:12px;margin-block-start:12px}
+    .stat{background:#fff;padding:10px;border-radius:10px;min-inline-size:94px;text-align:center;box-shadow:0 6px 18px rgba(12,18,26,0.04)}
 
     section{margin:22px 0}
-    h2{font-size:1.15rem;margin-bottom:10px}
+    h2{font-size:1.15rem;margin-block-end:10px}
     .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
 
     .card{background:#fff;padding:14px;border-radius:12px;box-shadow:0 8px 30px rgba(13,18,30,0.04)}
-    .card h3{margin:0 0 8px;font-size:1rem}
+    .card h3{margin-block-start:0;margin-block-end:8px;margin-inline:0;font-size:1rem}
     .muted{color:var(--muted);font-size:0.95rem}
 
-    .workshop .meta{font-size:0.9rem;color:var(--muted);margin-bottom:8px}
-    .project img{width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:8px}
+    .workshop .meta{font-size:0.9rem;color:var(--muted);margin-block-end:8px}
+    .project img{inline-size:100%;block-size:140px;object-fit:cover;border-radius:8px;margin-block-end:8px}
 
     .reviews .review{padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfdff);border:1px solid #f0f6ff}
 
     form .row{display:flex;gap:8px}
-    input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef9}
+    input,textarea{inline-size:100%;padding:10px;border-radius:8px;border:1px solid #e6eef9}
     footer{padding:18px 0;color:var(--muted);font-size:0.9rem;text-align:center}
 
     /* mobile */
-    @media(max-width:780px){.hero{grid-template-columns:1fr}.avatar{width:64px;height:64px}}
+    @media(max-inline-size:780px){.hero{grid-template-columns:1fr}.avatar{inline-size:64px;block-size:64px}}
 
     /* small helpers */
-    .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+    .tags{display:flex;gap:8px;flex-wrap:wrap;margin-block-start:8px}
     .tag{background:#eef6ff;padding:6px 8px;border-radius:8px;font-weight:600;font-size:0.85rem;color:var(--accent)}
 
     /* smooth-scroll target offset */
@@ -62,7 +62,7 @@
       <div class="brand">
         <img src="avatar.jpg" alt="Your photo" class="avatar" id="avatarImg" />
         <div>
-          <h1 id="authorName">[Your Name]</h1>
+          <h1 id="authorName">Tarun Y L</h1>
           <p class="lead">Tech educator — Workshops in coding, robotics & AI • Hands-on, project-led learning</p>
         </div>
       </div>
@@ -73,7 +73,7 @@
           <a href="#reviews">Reviews</a>
           <a href="#contact">Contact</a>
         </nav>
-        <div style="display:flex;align-items:center;gap:8px;margin-left:12px">
+        <div style="display:flex;align-items:center;gap:8px;margin-inline-start:12px">
           <a class="btn" href="#contact">Book Workshop</a>
         </div>
       </div>
@@ -89,13 +89,13 @@
             <div class="stat"><div style="font-weight:700">24</div><div class="muted">Workshops run</div></div>
             <div class="stat"><div style="font-weight:700">95%</div><div class="muted">Positive reviews</div></div>
           </div>
-          <div style="margin-top:12px">
+          <div style="margin-block-start:12px">
             <a class="btn" href="#workshops">See Workshops</a>
-            <a style="margin-left:10px;text-decoration:none;padding:10px 12px;border-radius:8px;border:1px solid rgba(11,118,239,0.12);font-weight:600" href="#projects">See Projects</a>
+            <a style="margin-inline-start:10px;text-decoration:none;padding:10px 12px;border-radius:8px;border:1px solid rgba(11,118,239,0.12);font-weight:600" href="#projects">See Projects</a>
           </div>
         </div>
 
-        <section id="workshops" class="workshop" style="margin-top:16px">
+        <section id="workshops" class="workshop" style="margin-block-start:16px">
           <h2>Workshops — What I teach</h2>
           <div class="grid">
             <div class="card">
@@ -131,18 +131,18 @@
       <aside>
         <div class="card">
           <h3>Quick contact</h3>
-          <p class="muted">Phone: <strong>[your-phone]</strong><br>Email: <strong>[your-email]</strong></p>
-          <p style="margin-top:8px"><a class="btn" href="#contact">Book a seat</a></p>
-          <hr style="margin:12px 0;border:none;border-top:1px solid #eef4ff">
+          <p class="muted">Phone: <strong>9591973452</strong><br>Email: <strong>codetobot25@gmail.com</strong></p>
+          <p style="margin-block-start:8px"><a class="btn" href="#contact">Book a seat</a></p>
+          <hr style="margin-block:12px;margin-inline:0;border:none;border-block-start:1px solid #eef4ff">
           <h3>Certificates</h3>
           <p class="muted">Each student receives a completion certificate and a GitHub repo (for programming courses).</p>
         </div>
 
-        <div style="height:12px"></div>
+        <div style="block-size:12px"></div>
         <div class="card">
           <h3>Popular project</h3>
-          <img src="project-sample.jpg" alt="sample project" style="width:100%;height:160px;object-fit:cover;border-radius:8px;margin-top:8px"/>
-          <p class="muted" style="margin-top:8px">Obstacle Avoidance Robot — students build, code, and test.</p>
+          <img src="project-sample.jpg" alt="sample project" style="inline-size:100%;block-size:160px;object-fit:cover;border-radius:8px;margin-block-start:8px"/>
+          <p class="muted" style="margin-block-start:8px">Obstacle Avoidance Robot — students build, code, and test.</p>
         </div>
       </aside>
     </section>
@@ -175,15 +175,15 @@
       <div class="grid">
         <div class="card review">
           <strong>Riya (Parent)</strong>
-          <p class="muted" style="margin-top:6px">"My son became confident with circuits after just three classes — clear teaching and lots of practice."</p>
+          <p class="muted" style="margin-block-start:6px">"My son became confident with circuits after just three classes — clear teaching and lots of practice."</p>
         </div>
         <div class="card review">
           <strong>Arjun (Student)</strong>
-          <p class="muted" style="margin-top:6px">"Loved building the robot. We coded and tested — teacher helped everyone step-by-step."</p>
+          <p class="muted" style="margin-block-start:6px">"Loved building the robot. We coded and tested — teacher helped everyone step-by-step."</p>
         </div>
         <div class="card review">
           <strong>Priya (Parent)</strong>
-          <p class="muted" style="margin-top:6px">"Professional and patient. Great for beginners and curious kids."</p>
+          <p class="muted" style="margin-block-start:6px">"Professional and patient. Great for beginners and curious kids."</p>
         </div>
       </div>
     </section>
@@ -196,24 +196,24 @@
           <p class="muted">Fill this form or message me on WhatsApp.</p>
           <form action="" onsubmit="event.preventDefault();alert('Replace this with a Google Form or email action URL.')">
             <div class="row"><input placeholder="Full name" required></div>
-            <div class="row" style="margin-top:8px"><input placeholder="Phone / WhatsApp" required></div>
-            <div style="margin-top:8px"><textarea placeholder="Which workshop are you interested in?" rows="3" required></textarea></div>
-            <div style="margin-top:10px"><button class="btn" type="submit">Send booking</button></div>
+            <div class="row" style="margin-block-start:8px"><input placeholder="Phone / WhatsApp" required></div>
+            <div style="margin-block-start:8px"><textarea placeholder="Which workshop are you interested in?" rows="3" required></textarea></div>
+            <div style="margin-block-start:10px"><button class="btn" type="submit">Send booking</button></div>
           </form>
         </div>
 
         <div class="card">
           <h3>Contact info</h3>
-          <p class="muted">Phone: <strong>[your-phone]</strong><br>Email: <strong>[your-email]</strong><br>Location: <strong>[City, State]</strong></p>
+          <p class="muted">Phone: <strong>9591973452</strong><br>Email: <strong>codetobot25@gmail.com</strong><br>Location: <strong>Bangalore, KA</strong></p>
 
-          <h3 style="margin-top:12px">Social</h3>
+          <h3 style="margin-block-start:12px">Social</h3>
           <p class="muted">Add links to LinkedIn, Instagram, and GitHub.</p>
         </div>
       </div>
     </section>
 
     <footer>
-      © <span id="year"></span> [Your Name] — Tech workshops • Built for GitHub Pages
+      © <span id="year"></span> Tarun Y L — Tech workshops • Built for GitHub Pages
     </footer>
   </div>
 
